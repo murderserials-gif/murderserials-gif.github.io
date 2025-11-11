@@ -1,0 +1,8 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.oaistatic.com	TRUE	/	FALSE	1999999999	__cf_bm	L3rUmeOAqn8GehNPyP3VKePmMqR6PZiEM5TghOIL8_g-1762564490-1.0.1.1-yHJKD2cZAVQSvhieiX4MPvOjwmKp8wDrC7RtsStEKtf2hrGUBO14BSXeMS2JqMxNW75m1dpsrcObQwSPHTiK_8LSyL2wb8oiIvdNYGfBxj0
+.oaistatic.com	TRUE	/	FALSE	1999999999	_cfuvid	eaIOvKDVs67yZ3387a8hvEoRk_sB6FM32T4Nykux7ZI-1762564490887-0.0.1.1-604800000
+cdn.oaistatic.com	TRUE	/	FALSE	1999999999	SameSite	None
+.lottiefiles.com	TRUE	/	FALSE	1999999999	__cf_bm	XaKU5H.5SEE8nSQa5lPxKaXW7BV2Vv1RiTw8B3dWXxQ-1762564496-1.0.1.1-osGFGuYuYXMo9EFKVdKmjH1TmI.RIjyhyTkwSFPruM8eK4IBx40oODAhQJvnKYbKmtQtWKf4azG0OtH03E.ym_cMjol3nL56nz0IiyUuDlU
+assets-v2.lottiefiles.com	TRUE	/	FALSE	1999999999	SameSite	None
+
